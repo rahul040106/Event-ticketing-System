@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Football arena">
+  <rect width="1200" height="675" fill="#22333b"/>
+  <rect y="270" width="1200" height="405" fill="#2f8f46"/>
+  <path d="M0 360h1200M600 270v405" stroke="#eaf4e4" stroke-width="8" opacity=".8"/>
+  <circle cx="600" cy="470" r="96" fill="none" stroke="#eaf4e4" stroke-width="8" opacity=".8"/>
+  <rect x="80" y="380" width="150" height="180" fill="none" stroke="#eaf4e4" stroke-width="8" opacity=".8"/>
+  <rect x="970" y="380" width="150" height="180" fill="none" stroke="#eaf4e4" stroke-width="8" opacity=".8"/>
+  <circle cx="600" cy="470" r="42" fill="#f8f7f2"/>
+  <path d="M579 455h42l13 35-34 23-34-23z" fill="#1d2933"/>
+  <path d="M90 120c155-72 325-108 510-108s355 36 510 108v138H90z" fill="#d6452f"/>
+  <text x="64" y="606" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="700">FOOTBALL</text>
+</svg>

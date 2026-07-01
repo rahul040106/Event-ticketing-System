@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Basketball court">
+  <rect width="1200" height="675" fill="#151515"/>
+  <rect x="120" y="95" width="960" height="500" rx="18" fill="#c7772e"/>
+  <path d="M600 95v500M120 345h960" stroke="#fff8e8" stroke-width="9"/>
+  <circle cx="600" cy="345" r="90" fill="none" stroke="#fff8e8" stroke-width="9"/>
+  <circle cx="600" cy="345" r="115" fill="#d6452f"/>
+  <path d="M485 345h230M600 230v230M520 270c62 48 96 103 100 166M680 270c-62 48-96 103-100 166" stroke="#1f1f1f" stroke-width="12" fill="none"/>
+  <text x="64" y="606" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="700">BASKETBALL</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Kabaddi arena">
+  <rect width="1200" height="675" fill="#202c39"/>
+  <rect x="170" y="110" width="860" height="480" rx="18" fill="#bc6c25"/>
+  <path d="M600 110v480M170 350h860M340 110v480M860 110v480" stroke="#fff7ed" stroke-width="9" opacity=".82"/>
+  <circle cx="485" cy="335" r="38" fill="#f4f7f2"/>
+  <path d="M520 352c92 58 168 48 228-30" fill="none" stroke="#f4f7f2" stroke-width="26" stroke-linecap="round"/>
+  <path d="M460 382l-78 75m125-76l68 96" stroke="#f4f7f2" stroke-width="24" stroke-linecap="round"/>
+  <text x="64" y="606" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="700">KABADDI</text>
+</svg>

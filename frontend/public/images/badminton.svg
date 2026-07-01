@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Badminton court">
+  <rect width="1200" height="675" fill="#252422"/>
+  <rect x="160" y="120" width="880" height="470" rx="22" fill="#1f7a65"/>
+  <path d="M600 120v470M160 355h880M250 120v470M950 120v470" stroke="#fff" stroke-width="8" opacity=".78"/>
+  <path d="M168 340h864" stroke="#e9c46a" stroke-width="14"/>
+  <path d="M740 215l118 118m0-118L740 333" stroke="#f4f7f2" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="722" cy="197" r="24" fill="#f4f7f2"/>
+  <text x="64" y="606" fill="#fff" font-family="Arial, sans-serif" font-size="72" font-weight="700">BADMINTON</text>
+</svg>
