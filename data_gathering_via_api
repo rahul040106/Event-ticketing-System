@@ -1,0 +1,717 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPWuiDz1xWVgNr3x45Lz296",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/rahul040106/Event-ticketing-System/blob/main/data_gathering_via_api\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "df = df[['id', 'title', 'original_title', 'overview', 'adult', 'original_language', 'popularity', 'vote_average', 'vote_count']]"
+      ],
+      "metadata": {
+        "id": "tIWIm0euwFIT"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 13,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ZgW6lckxtQeb",
+        "outputId": "d0f179bc-6ec2-4aac-cd7d-ee718fcb2add"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{\"page\":2,\"results\":[{\"adult\":false,\"backdrop_path\":\"/s3tHm62ohyb0I5vSnPrpczCBtSX.jpg\",\"id\":1304313,\"title\":\"Lee Cronin's The Mummy\",\"original_title\":\"Lee Cronin's The Mummy\",\"overview\":\"The young daughter of a journalist disappears into the desert without a trace—eight years later, the broken family is shocked when she is returned to them, as what should be a joyful reunion turns into a living nightmare.\",\"poster_path\":\"/1q308iixueCU4pFtSYugNOevtNx.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[27,9648],\"popularity\":117.9941,\"release_date\":\"2026-04-15\",\"softcore\":false,\"video\":false,\"vote_average\":7.979,\"vote_count\":2212},{\"adult\":false,\"backdrop_path\":\"/jLuGZc84MvPYCQomQg9DI72mstt.jpg\",\"id\":1202033,\"title\":\"Enola Holmes 3\",\"original_title\":\"Enola Holmes 3\",\"overview\":\"Adventure follows detective Enola Holmes to Malta, where her plans to tie the knot unravel when Sherlock's disappearance plunges her into a perilous case.\",\"poster_path\":\"/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[12,80,9648],\"popularity\":88.6903,\"release_date\":\"2026-06-30\",\"softcore\":false,\"video\":false,\"vote_average\":6.999,\"vote_count\":388},{\"adult\":false,\"backdrop_path\":\"/9JgPIYH9I5KMGuJHwKjghoaazok.jpg\",\"id\":1633263,\"title\":\"Wonderful Nightmare\",\"original_title\":\"Wonderful Nightmare\",\"overview\":\"A high-flying, career-driven lawyer dies prematurely due to a clerical error in heaven.\",\"poster_path\":\"/5plgPtzwuIHUKMN044igzRkbd90.jpg\",\"media_type\":\"movie\",\"original_language\":\"tl\",\"genre_ids\":[18,10749,35],\"popularity\":21.6554,\"release_date\":\"2026-04-04\",\"softcore\":false,\"video\":false,\"vote_average\":8.8,\"vote_count\":3},{\"adult\":false,\"backdrop_path\":\"/vOrbq0qe3BMpGLcbYQPUP9VTN72.jpg\",\"id\":1491920,\"title\":\"Kung Fu Soccer\",\"original_title\":\"功夫女足\",\"overview\":\"The \\\"Supreme Invincible Cup\\\" is about to begin, and a host of top teams are about to engage in an unprecedented showdown! But the Kung Fu Women's Soccer Team has been dealt a hellish script right from the start?! Their opponents are all highly skilled, and external pressure is mounting. The schemes on the field are one after another... Can they use their kung fu to turn the tide on the green field?\",\"poster_path\":\"/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg\",\"media_type\":\"movie\",\"original_language\":\"zh\",\"genre_ids\":[18,35,28],\"popularity\":53.4164,\"release_date\":\"2026-07-11\",\"softcore\":false,\"video\":false,\"vote_average\":5.2,\"vote_count\":6},{\"adult\":false,\"backdrop_path\":\"/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg\",\"id\":1242332,\"title\":\"Normal\",\"original_title\":\"Normal\",\"overview\":\"An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.\",\"poster_path\":\"/g8JqVRu2eC5SGJd9idauTXurMl2.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[28,80,53],\"popularity\":30.5378,\"release_date\":\"2026-04-16\",\"softcore\":false,\"video\":false,\"vote_average\":6.981,\"vote_count\":293},{\"adult\":false,\"backdrop_path\":\"/5cEmmIMunNk3JRij4nTitFtikIg.jpg\",\"id\":1710008,\"title\":\"Nothing to Lose\",\"original_title\":\"Jusqu'au bout\",\"overview\":\"She gave everything to become a mother, so when her young son falls ill, Jada will stop at  nothing to find a donor and save him — no matter the cost.\",\"poster_path\":\"/3SKN8QZptMm8KfCCQtEmyh1Zkgz.jpg\",\"media_type\":\"movie\",\"original_language\":\"fr\",\"genre_ids\":[18,28],\"popularity\":31.9359,\"release_date\":\"2026-07-08\",\"softcore\":false,\"video\":false,\"vote_average\":5.423,\"vote_count\":26},{\"adult\":false,\"backdrop_path\":\"/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg\",\"id\":1226863,\"title\":\"The Super Mario Galaxy Movie\",\"original_title\":\"The Super Mario Galaxy Movie\",\"overview\":\"Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.\",\"poster_path\":\"/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[10751,35,12,14,16],\"popularity\":142.4245,\"release_date\":\"2026-04-01\",\"softcore\":false,\"video\":false,\"vote_average\":8.254,\"vote_count\":3066},{\"adult\":false,\"backdrop_path\":\"/s6ly8laenkHWlIBRkLSfIuEMLC6.jpg\",\"id\":1275779,\"title\":\"Disclosure Day\",\"original_title\":\"Disclosure Day\",\"overview\":\"A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.\",\"poster_path\":\"/259wnijEJoJLPuZuscxDTqwnypw.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[878,53],\"popularity\":538.5655,\"release_date\":\"2026-06-10\",\"softcore\":false,\"video\":false,\"vote_average\":6.687,\"vote_count\":871},{\"adult\":false,\"backdrop_path\":\"/xWBiXclrRmTggQHMRsIn84YHavs.jpg\",\"id\":1273221,\"title\":\"Scary Movie\",\"original_title\":\"Scary Movie\",\"overview\":\"Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.\",\"poster_path\":\"/1KlYdWoOrbL5ux357rW9LC155qw.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[35,27],\"popularity\":404.2114,\"release_date\":\"2026-06-03\",\"softcore\":false,\"video\":false,\"vote_average\":5.4,\"vote_count\":448},{\"adult\":false,\"backdrop_path\":\"/a8uQvrplTkhGJQog6GZ6CqF8An6.jpg\",\"id\":1301421,\"title\":\"The Sheep Detectives\",\"original_title\":\"The Sheep Detectives\",\"overview\":\"George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers.\",\"poster_path\":\"/mGWOmj2jHFol3kOGNv1EhbSDDE1.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[35,10751,9648],\"popularity\":87.8081,\"release_date\":\"2026-04-30\",\"softcore\":false,\"video\":false,\"vote_average\":7.894,\"vote_count\":915},{\"adult\":false,\"backdrop_path\":\"/qv2gffpbllYE1Pxz5nhYQmYuht5.jpg\",\"id\":1058424,\"title\":\"Hope\",\"original_title\":\"호프\",\"overview\":\"In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.\",\"poster_path\":\"/1n37BJchWHLiSYQkuFxe5KjB951.jpg\",\"media_type\":\"movie\",\"original_language\":\"ko\",\"genre_ids\":[878,9648,28],\"popularity\":21.1091,\"release_date\":\"2026-07-15\",\"softcore\":false,\"video\":false,\"vote_average\":8.0,\"vote_count\":2},{\"adult\":false,\"backdrop_path\":\"/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg\",\"id\":1715492,\"title\":\"Shipwrecked: Nightmare at Sea\",\"original_title\":\"Shipwrecked: Nightmare at Sea\",\"overview\":\"Never-before-seen footage and survivor accounts trace the 2012 shipwreck of a luxury cruise and the disaster that ensued, in this immersive documentary.\",\"poster_path\":\"/z9z9e5HgOTPuFVIVhxnHnbk89U2.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[99],\"popularity\":25.4502,\"release_date\":\"2026-07-10\",\"softcore\":false,\"video\":false,\"vote_average\":7.974,\"vote_count\":19},{\"adult\":false,\"backdrop_path\":\"/ouEdGbvYnhAnHJYLYDkISs3X9yJ.jpg\",\"id\":1381202,\"title\":\"The Outer Threat\",\"original_title\":\"The Outer Threat\",\"overview\":\"After making a groundbreaking extraterrestrial discovery, astrophysicists Daniel and Michelle are forced to flee from home with their family — pursued through the countryside by a relentless and anonymous assailant. As their flight unfolds, the line between cosmic revelation and human paranoia blurs, leading to a tense and emotional confrontation that challenges the boundaries of understanding, science, and survival.\",\"poster_path\":\"/3ZaO8yZwGo4PJSgwLwSowD4EBbN.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[878,53],\"popularity\":19.914,\"release_date\":\"2026-07-10\",\"softcore\":false,\"video\":false,\"vote_average\":4.4,\"vote_count\":5},{\"adult\":false,\"backdrop_path\":\"/szKv713FcUXx6hcfdY369vtkmzr.jpg\",\"id\":1127384,\"title\":\"Deep Water\",\"original_title\":\"Deep Water\",\"overview\":\"A group of international passengers on a flight from Los Angeles to Shanghai is forced to make an emergency landing in shark-infested waters. The terrified group is forced to work together and overcome their differences if they hope to escape their sinking plane and the frenzy of sharks drawn to the wreckage.\",\"poster_path\":\"/kjcuS7xaRyqRjVaVcH4t0qHshuX.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[27,53],\"popularity\":206.9994,\"release_date\":\"2026-04-30\",\"softcore\":false,\"video\":false,\"vote_average\":7.343,\"vote_count\":207},{\"adult\":false,\"backdrop_path\":\"/ce0RjYfcgzQeiT3PjaARWv5PVQO.jpg\",\"id\":1321008,\"title\":\"Black Box\",\"original_title\":\"Black Box\",\"overview\":\"A routine domestic flight turns into the flight from hell through a series of inexplicable phenomena and raw terror. Surreal encounters blur the boundaries between reality and nightmare. Passengers fight against all the odds in an attempt to survive while combating bizarre technological malfunctions, accelerating supernatural events and alien influences.\",\"poster_path\":\"/O7vJPEWsnLrKqPYHIHKG8zlEK1.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[27,53,878],\"popularity\":105.0172,\"release_date\":\"2026-06-25\",\"softcore\":false,\"video\":false,\"vote_average\":6.225,\"vote_count\":20},{\"adult\":false,\"backdrop_path\":\"/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg\",\"id\":1327819,\"title\":\"Hoppers\",\"original_title\":\"Hoppers\",\"overview\":\"Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.\",\"poster_path\":\"/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[12,16,35,10751,878],\"popularity\":84.2542,\"release_date\":\"2026-03-04\",\"softcore\":false,\"video\":false,\"vote_average\":8.205,\"vote_count\":1917},{\"adult\":false,\"backdrop_path\":\"/sSwxsbLD5jpGadBi0pPMzm7rTNS.jpg\",\"id\":1580803,\"title\":\"Susana and Elvira: No Plan B\",\"original_title\":\"Susana y Elvira: Sin plan B\",\"overview\":\"Susana and Elvira, two former best friends, reunite after two years apart to organize the celebrity wedding of the year.\",\"poster_path\":\"/amqNq4a3cugpf48nfpZFJwnFzbb.jpg\",\"media_type\":\"movie\",\"original_language\":\"es\",\"genre_ids\":[10749,35,18],\"popularity\":5.729,\"release_date\":\"2026-05-28\",\"softcore\":false,\"video\":false,\"vote_average\":0.0,\"vote_count\":0},{\"adult\":false,\"backdrop_path\":\"/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg\",\"id\":1325734,\"title\":\"The Drama\",\"original_title\":\"The Drama\",\"overview\":\"A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.\",\"poster_path\":\"/qhGCY6DIemLoCi7x1GuEt98m4JF.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[10749,35,18],\"popularity\":38.5535,\"release_date\":\"2026-04-01\",\"softcore\":false,\"video\":false,\"vote_average\":6.926,\"vote_count\":1213},{\"adult\":false,\"backdrop_path\":\"/qJ2KSHJhlFvASBMLbGuP7OFMaFg.jpg\",\"id\":1413976,\"title\":\"Citizen Vigilante\",\"original_title\":\"Citizen Vigilante\",\"overview\":\"A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.\",\"poster_path\":\"/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[53,28,80],\"popularity\":217.2501,\"release_date\":\"2026-06-19\",\"softcore\":false,\"video\":false,\"vote_average\":6.504,\"vote_count\":241},{\"adult\":false,\"backdrop_path\":\"/bpp58yHuQmpt6xwggI63mVRw7po.jpg\",\"id\":1198994,\"title\":\"Send Help\",\"original_title\":\"Send Help\",\"overview\":\"Two colleagues become stranded on a deserted island, the only survivors of a plane crash. On the island, they must overcome past grievances and work together to survive, but ultimately, it's a battle of wills and wits to make it out alive.\",\"poster_path\":\"/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg\",\"media_type\":\"movie\",\"original_language\":\"en\",\"genre_ids\":[27,53,35],\"popularity\":54.1747,\"release_date\":\"2026-01-22\",\"softcore\":false,\"video\":false,\"vote_average\":7.047,\"vote_count\":1946}],\"total_pages\":500,\"total_results\":10000}\n"
+          ]
+        }
+      ],
+      "source": [
+        "import requests\n",
+        "\n",
+        "url = \"https://api.themoviedb.org/3/trending/movie/day?api_key=65010fa57a5cc195f0ca63bd4af2dc8f&language=en-US&page=3\"\n",
+        "\n",
+        "headers = {\n",
+        "    \"accept\": \"application/json\",\n",
+        "    \"Authorization\": \"Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI2NTAxMGZhNTdhNWNjMTk1ZjBjYTYzYmQ0YWYyZGM4ZiIsIm5iZiI6MTc4NDAxMzI2NS4wMzAwMDAyLCJzdWIiOiI2YTU1ZTFkMWIyOGYzODJlODhjZjI3MGIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.ba7qLoGK5gP2PaOvIOtuRH8vxvrbbD7Yd--qkHoVP3A\"\n",
+        "}\n",
+        "\n",
+        "response = requests.get(url, headers=headers)\n",
+        "\n",
+        "print(response.text)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import pandas as pd\n",
+        "\n",
+        "df = pd.DataFrame(response.json()['results'])"
+      ],
+      "metadata": {
+        "id": "u0YuL7VXte70"
+      },
+      "execution_count": 6,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "df.head()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 327
+        },
+        "id": "pzqyBqncut2H",
+        "outputId": "7593df45-06b0-44b4-a2e7-24ad049236ed"
+      },
+      "execution_count": 18,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "        id           title  original_title  \\\n",
+              "0  1083381       Backrooms       Backrooms   \n",
+              "1  1339713       Obsession       Obsession   \n",
+              "2  1368337     The Odyssey     The Odyssey   \n",
+              "3  1108427           Moana           Moana   \n",
+              "4  1212763  Evil Dead Burn  Evil Dead Burn   \n",
+              "\n",
+              "                                            overview  adult original_language  \\\n",
+              "0  A strange doorway appears in the basement of a...  False                en   \n",
+              "1  After breaking the mysterious \"One Wish Willow...  False                en   \n",
+              "2  Odysseus, the legendary King of Ithaca, embark...  False                en   \n",
+              "3  Teenage Moana answers the Ocean's call and, fo...  False                en   \n",
+              "4  After her husband's abrupt death, a woman seek...  False                en   \n",
+              "\n",
+              "   popularity  vote_average  vote_count  \n",
+              "0    337.4138         6.800        1016  \n",
+              "1    710.4971         8.265        2922  \n",
+              "2    145.7470         5.300          31  \n",
+              "3    414.1398         5.400          77  \n",
+              "4    137.0650         6.900         114  "
+            ],
+            "text/html": [
+              "\n",
+              "  <div id=\"df-e1553553-c9b6-4095-b327-900cda1114c0\" class=\"colab-df-container\">\n",
+              "    <div>\n",
+              "<style scoped>\n",
+              "    .dataframe tbody tr th:only-of-type {\n",
+              "        vertical-align: middle;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe tbody tr th {\n",
+              "        vertical-align: top;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe thead th {\n",
+              "        text-align: right;\n",
+              "    }\n",
+              "</style>\n",
+              "<table border=\"1\" class=\"dataframe\">\n",
+              "  <thead>\n",
+              "    <tr style=\"text-align: right;\">\n",
+              "      <th></th>\n",
+              "      <th>id</th>\n",
+              "      <th>title</th>\n",
+              "      <th>original_title</th>\n",
+              "      <th>overview</th>\n",
+              "      <th>adult</th>\n",
+              "      <th>original_language</th>\n",
+              "      <th>popularity</th>\n",
+              "      <th>vote_average</th>\n",
+              "      <th>vote_count</th>\n",
+              "    </tr>\n",
+              "  </thead>\n",
+              "  <tbody>\n",
+              "    <tr>\n",
+              "      <th>0</th>\n",
+              "      <td>1083381</td>\n",
+              "      <td>Backrooms</td>\n",
+              "      <td>Backrooms</td>\n",
+              "      <td>A strange doorway appears in the basement of a...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>337.4138</td>\n",
+              "      <td>6.800</td>\n",
+              "      <td>1016</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>1</th>\n",
+              "      <td>1339713</td>\n",
+              "      <td>Obsession</td>\n",
+              "      <td>Obsession</td>\n",
+              "      <td>After breaking the mysterious \"One Wish Willow...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>710.4971</td>\n",
+              "      <td>8.265</td>\n",
+              "      <td>2922</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>2</th>\n",
+              "      <td>1368337</td>\n",
+              "      <td>The Odyssey</td>\n",
+              "      <td>The Odyssey</td>\n",
+              "      <td>Odysseus, the legendary King of Ithaca, embark...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>145.7470</td>\n",
+              "      <td>5.300</td>\n",
+              "      <td>31</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>3</th>\n",
+              "      <td>1108427</td>\n",
+              "      <td>Moana</td>\n",
+              "      <td>Moana</td>\n",
+              "      <td>Teenage Moana answers the Ocean's call and, fo...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>414.1398</td>\n",
+              "      <td>5.400</td>\n",
+              "      <td>77</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>4</th>\n",
+              "      <td>1212763</td>\n",
+              "      <td>Evil Dead Burn</td>\n",
+              "      <td>Evil Dead Burn</td>\n",
+              "      <td>After her husband's abrupt death, a woman seek...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>137.0650</td>\n",
+              "      <td>6.900</td>\n",
+              "      <td>114</td>\n",
+              "    </tr>\n",
+              "  </tbody>\n",
+              "</table>\n",
+              "</div>\n",
+              "    <div class=\"colab-df-buttons\">\n",
+              "\n",
+              "  <div class=\"colab-df-container\">\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-e1553553-c9b6-4095-b327-900cda1114c0')\"\n",
+              "            title=\"Convert this dataframe to an interactive table.\"\n",
+              "            style=\"display:none;\">\n",
+              "\n",
+              "  <svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24px\" viewBox=\"0 -960 960 960\">\n",
+              "    <path d=\"M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z\"/>\n",
+              "  </svg>\n",
+              "    </button>\n",
+              "\n",
+              "  <style>\n",
+              "    .colab-df-container {\n",
+              "      display:flex;\n",
+              "      gap: 12px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert {\n",
+              "      background-color: #E8F0FE;\n",
+              "      border: none;\n",
+              "      border-radius: 50%;\n",
+              "      cursor: pointer;\n",
+              "      display: none;\n",
+              "      fill: #1967D2;\n",
+              "      height: 32px;\n",
+              "      padding: 0 0 0 0;\n",
+              "      width: 32px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert:hover {\n",
+              "      background-color: #E2EBFA;\n",
+              "      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);\n",
+              "      fill: #174EA6;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-buttons div {\n",
+              "      margin-bottom: 4px;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert {\n",
+              "      background-color: #3B4455;\n",
+              "      fill: #D2E3FC;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert:hover {\n",
+              "      background-color: #434B5C;\n",
+              "      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);\n",
+              "      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));\n",
+              "      fill: #FFFFFF;\n",
+              "    }\n",
+              "  </style>\n",
+              "\n",
+              "    <script>\n",
+              "      const buttonEl =\n",
+              "        document.querySelector('#df-e1553553-c9b6-4095-b327-900cda1114c0 button.colab-df-convert');\n",
+              "      buttonEl.style.display =\n",
+              "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
+              "\n",
+              "      async function convertToInteractive(key) {\n",
+              "        const element = document.querySelector('#df-e1553553-c9b6-4095-b327-900cda1114c0');\n",
+              "        const dataTable =\n",
+              "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
+              "                                                    [key], {});\n",
+              "        if (!dataTable) return;\n",
+              "\n",
+              "        const docLinkHtml = 'Like what you see? Visit the ' +\n",
+              "          '<a target=\"_blank\" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'\n",
+              "          + ' to learn more about interactive tables.';\n",
+              "        element.innerHTML = '';\n",
+              "        dataTable['output_type'] = 'display_data';\n",
+              "        await google.colab.output.renderOutput(dataTable, element);\n",
+              "        const docLink = document.createElement('div');\n",
+              "        docLink.innerHTML = docLinkHtml;\n",
+              "        element.appendChild(docLink);\n",
+              "      }\n",
+              "    </script>\n",
+              "  </div>\n",
+              "\n",
+              "\n",
+              "    </div>\n",
+              "  </div>\n"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "dataframe",
+              "variable_name": "df",
+              "summary": "{\n  \"name\": \"df\",\n  \"rows\": 20,\n  \"fields\": [\n    {\n      \"column\": \"id\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 225540,\n        \"min\": 687163,\n        \"max\": 1595852,\n        \"num_unique_values\": 20,\n        \"samples\": [\n          1083381,\n          1368314,\n          936075\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"title\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 20,\n        \"samples\": [\n          \"Backrooms\",\n          \"Passenger\",\n          \"Michael\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"original_title\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 20,\n        \"samples\": [\n          \"Backrooms\",\n          \"Passenger\",\n          \"Michael\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"overview\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 20,\n        \"samples\": [\n          \"A strange doorway appears in the basement of a furniture showroom.\",\n          \"After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger that won't stop until it claims them both turns their van life adventure into a nightmare.\",\n          \"The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"adult\",\n      \"properties\": {\n        \"dtype\": \"boolean\",\n        \"num_unique_values\": 1,\n        \"samples\": [\n          false\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"original_language\",\n      \"properties\": {\n        \"dtype\": \"category\",\n        \"num_unique_values\": 5,\n        \"samples\": [\n          \"zh\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"popularity\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 206.5175139821188,\n        \"min\": 5.6238,\n        \"max\": 710.4971,\n        \"num_unique_values\": 20,\n        \"samples\": [\n          337.4138\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"vote_average\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 2.817209049564368,\n        \"min\": 0.0,\n        \"max\": 8.704,\n        \"num_unique_values\": 17,\n        \"samples\": [\n          6.8\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"vote_count\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 1572,\n        \"min\": 0,\n        \"max\": 6029,\n        \"num_unique_values\": 18,\n        \"samples\": [\n          1016\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    }\n  ]\n}"
+            }
+          },
+          "metadata": {},
+          "execution_count": 18
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "dM6nDaRfu14T"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "df.shape"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UXUbJ86mu-tX",
+        "outputId": "6643f5d2-1784-459e-bbd0-7fcc9b2ade8d"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "(20, 9)"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 12
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "data = pd.DataFrame()"
+      ],
+      "metadata": {
+        "id": "tsZUT8Hwyun7"
+      },
+      "execution_count": 20,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1,501):\n",
+        "    url = f\"https://api.themoviedb.org/3/trending/movie/day?api_key=65010fa57a5cc195f0ca63bd4af2dc8f&language=en-US&page={i}\".format(i)\n",
+        "\n",
+        "    headers = {\n",
+        "        \"accept\": \"application/json\",\n",
+        "        \"Authorization\": \"Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI2NTAxMGZhNTdhNWNjMTk1ZjBjYTYzYmQ0YWYyZGM4ZiIsIm5iZiI6MTc4NDAxMzI2NS4wMzAwMDAyLCJzdWIiOiI2YTU1ZTFkMWIyOGYzODJlODhjZjI3MGIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.ba7qLoGK5gP2PaOvIOtuRH8vxvrbbD7Yd--qkHoVP3A\"\n",
+        "    }\n",
+        "\n",
+        "    response = requests.get(url, headers=headers)\n",
+        "\n",
+        "    df = pd.DataFrame(response.json()['results'])\n",
+        "\n",
+        "    df = df[['id', 'title', 'original_title', 'overview', 'adult', 'original_language', 'popularity', 'vote_average', 'vote_count', 'release_date']]\n",
+        "\n",
+        "    final_data = pd.concat([final_data, df], ignore_index=False)"
+      ],
+      "metadata": {
+        "id": "cSKpkJ3CvB0c"
+      },
+      "execution_count": 25,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "final_data.shape"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_rJkS50Xyrbw",
+        "outputId": "de9e1179-50af-4766-ec9f-b76ef344bc39"
+      },
+      "execution_count": 26,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "(10019, 10)"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 26
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "final_data.head()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 556
+        },
+        "id": "8bsrL4lmy1CV",
+        "outputId": "ac19d061-7f97-4865-bfc7-9413c64d5c32"
+      },
+      "execution_count": 27,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "       id                                              title  \\\n",
+              "0  357400             Digimon Adventure tri. Part 1: Reunion   \n",
+              "1  357324                                      Glory & Honor   \n",
+              "2  356305                                           Why Him?   \n",
+              "3  354565          Chuji's Travel Diary: Koshu Swordfighting   \n",
+              "4  353595  LEGO DC Comics Super Heroes: Justice League - ...   \n",
+              "\n",
+              "                                      original_title  \\\n",
+              "0                           デジモンアドベンチャー tri. 第１章「再会」   \n",
+              "1                                      Glory & Honor   \n",
+              "2                                           Why Him?   \n",
+              "3                                        忠次旅日記 甲州殺陣篇   \n",
+              "4  LEGO DC Comics Super Heroes: Justice League - ...   \n",
+              "\n",
+              "                                            overview  adult original_language  \\\n",
+              "0  After years of inactivity, the DigiDestined re...  False                ja   \n",
+              "1  The true story about Robert Peary's forgotten ...  False                en   \n",
+              "2  A dad forms a bitter rivalry with his daughter...  False                en   \n",
+              "3                      The first of Chuji's Travels.  False                ja   \n",
+              "4  Crime is on the run as the newly formed Justic...  False                en   \n",
+              "\n",
+              "   popularity  vote_average  vote_count release_date  \n",
+              "0      1.2657         6.800         100   2015-11-21  \n",
+              "1      1.0104         0.000           0   1998-03-01  \n",
+              "2      3.2350         6.385        4433   2016-12-22  \n",
+              "3      0.4731         7.000           1   1927-03-10  \n",
+              "4      1.6177         6.599         147   2015-08-25  "
+            ],
+            "text/html": [
+              "\n",
+              "  <div id=\"df-bd182e88-6e90-4296-b360-30504411677c\" class=\"colab-df-container\">\n",
+              "    <div>\n",
+              "<style scoped>\n",
+              "    .dataframe tbody tr th:only-of-type {\n",
+              "        vertical-align: middle;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe tbody tr th {\n",
+              "        vertical-align: top;\n",
+              "    }\n",
+              "\n",
+              "    .dataframe thead th {\n",
+              "        text-align: right;\n",
+              "    }\n",
+              "</style>\n",
+              "<table border=\"1\" class=\"dataframe\">\n",
+              "  <thead>\n",
+              "    <tr style=\"text-align: right;\">\n",
+              "      <th></th>\n",
+              "      <th>id</th>\n",
+              "      <th>title</th>\n",
+              "      <th>original_title</th>\n",
+              "      <th>overview</th>\n",
+              "      <th>adult</th>\n",
+              "      <th>original_language</th>\n",
+              "      <th>popularity</th>\n",
+              "      <th>vote_average</th>\n",
+              "      <th>vote_count</th>\n",
+              "      <th>release_date</th>\n",
+              "    </tr>\n",
+              "  </thead>\n",
+              "  <tbody>\n",
+              "    <tr>\n",
+              "      <th>0</th>\n",
+              "      <td>357400</td>\n",
+              "      <td>Digimon Adventure tri. Part 1: Reunion</td>\n",
+              "      <td>デジモンアドベンチャー tri. 第１章「再会」</td>\n",
+              "      <td>After years of inactivity, the DigiDestined re...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>ja</td>\n",
+              "      <td>1.2657</td>\n",
+              "      <td>6.800</td>\n",
+              "      <td>100</td>\n",
+              "      <td>2015-11-21</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>1</th>\n",
+              "      <td>357324</td>\n",
+              "      <td>Glory &amp; Honor</td>\n",
+              "      <td>Glory &amp; Honor</td>\n",
+              "      <td>The true story about Robert Peary's forgotten ...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>1.0104</td>\n",
+              "      <td>0.000</td>\n",
+              "      <td>0</td>\n",
+              "      <td>1998-03-01</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>2</th>\n",
+              "      <td>356305</td>\n",
+              "      <td>Why Him?</td>\n",
+              "      <td>Why Him?</td>\n",
+              "      <td>A dad forms a bitter rivalry with his daughter...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>3.2350</td>\n",
+              "      <td>6.385</td>\n",
+              "      <td>4433</td>\n",
+              "      <td>2016-12-22</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>3</th>\n",
+              "      <td>354565</td>\n",
+              "      <td>Chuji's Travel Diary: Koshu Swordfighting</td>\n",
+              "      <td>忠次旅日記 甲州殺陣篇</td>\n",
+              "      <td>The first of Chuji's Travels.</td>\n",
+              "      <td>False</td>\n",
+              "      <td>ja</td>\n",
+              "      <td>0.4731</td>\n",
+              "      <td>7.000</td>\n",
+              "      <td>1</td>\n",
+              "      <td>1927-03-10</td>\n",
+              "    </tr>\n",
+              "    <tr>\n",
+              "      <th>4</th>\n",
+              "      <td>353595</td>\n",
+              "      <td>LEGO DC Comics Super Heroes: Justice League - ...</td>\n",
+              "      <td>LEGO DC Comics Super Heroes: Justice League - ...</td>\n",
+              "      <td>Crime is on the run as the newly formed Justic...</td>\n",
+              "      <td>False</td>\n",
+              "      <td>en</td>\n",
+              "      <td>1.6177</td>\n",
+              "      <td>6.599</td>\n",
+              "      <td>147</td>\n",
+              "      <td>2015-08-25</td>\n",
+              "    </tr>\n",
+              "  </tbody>\n",
+              "</table>\n",
+              "</div>\n",
+              "    <div class=\"colab-df-buttons\">\n",
+              "\n",
+              "  <div class=\"colab-df-container\">\n",
+              "    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-bd182e88-6e90-4296-b360-30504411677c')\"\n",
+              "            title=\"Convert this dataframe to an interactive table.\"\n",
+              "            style=\"display:none;\">\n",
+              "\n",
+              "  <svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24px\" viewBox=\"0 -960 960 960\">\n",
+              "    <path d=\"M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z\"/>\n",
+              "  </svg>\n",
+              "    </button>\n",
+              "\n",
+              "  <style>\n",
+              "    .colab-df-container {\n",
+              "      display:flex;\n",
+              "      gap: 12px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert {\n",
+              "      background-color: #E8F0FE;\n",
+              "      border: none;\n",
+              "      border-radius: 50%;\n",
+              "      cursor: pointer;\n",
+              "      display: none;\n",
+              "      fill: #1967D2;\n",
+              "      height: 32px;\n",
+              "      padding: 0 0 0 0;\n",
+              "      width: 32px;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-convert:hover {\n",
+              "      background-color: #E2EBFA;\n",
+              "      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);\n",
+              "      fill: #174EA6;\n",
+              "    }\n",
+              "\n",
+              "    .colab-df-buttons div {\n",
+              "      margin-bottom: 4px;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert {\n",
+              "      background-color: #3B4455;\n",
+              "      fill: #D2E3FC;\n",
+              "    }\n",
+              "\n",
+              "    [theme=dark] .colab-df-convert:hover {\n",
+              "      background-color: #434B5C;\n",
+              "      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);\n",
+              "      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));\n",
+              "      fill: #FFFFFF;\n",
+              "    }\n",
+              "  </style>\n",
+              "\n",
+              "    <script>\n",
+              "      const buttonEl =\n",
+              "        document.querySelector('#df-bd182e88-6e90-4296-b360-30504411677c button.colab-df-convert');\n",
+              "      buttonEl.style.display =\n",
+              "        google.colab.kernel.accessAllowed ? 'block' : 'none';\n",
+              "\n",
+              "      async function convertToInteractive(key) {\n",
+              "        const element = document.querySelector('#df-bd182e88-6e90-4296-b360-30504411677c');\n",
+              "        const dataTable =\n",
+              "          await google.colab.kernel.invokeFunction('convertToInteractive',\n",
+              "                                                    [key], {});\n",
+              "        if (!dataTable) return;\n",
+              "\n",
+              "        const docLinkHtml = 'Like what you see? Visit the ' +\n",
+              "          '<a target=\"_blank\" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'\n",
+              "          + ' to learn more about interactive tables.';\n",
+              "        element.innerHTML = '';\n",
+              "        dataTable['output_type'] = 'display_data';\n",
+              "        await google.colab.output.renderOutput(dataTable, element);\n",
+              "        const docLink = document.createElement('div');\n",
+              "        docLink.innerHTML = docLinkHtml;\n",
+              "        element.appendChild(docLink);\n",
+              "      }\n",
+              "    </script>\n",
+              "  </div>\n",
+              "\n",
+              "\n",
+              "    </div>\n",
+              "  </div>\n"
+            ],
+            "application/vnd.google.colaboratory.intrinsic+json": {
+              "type": "dataframe",
+              "variable_name": "final_data",
+              "summary": "{\n  \"name\": \"final_data\",\n  \"rows\": 10019,\n  \"fields\": [\n    {\n      \"column\": \"id\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 624503,\n        \"min\": 6,\n        \"max\": 1731443,\n        \"num_unique_values\": 8341,\n        \"samples\": [\n          21610,\n          22970,\n          1196942\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"title\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 8141,\n        \"samples\": [\n          \"The Passengers of the Night\",\n          \"Poldi\",\n          \"Nowhere Special\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"original_title\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 8190,\n        \"samples\": [\n          \"The Summoning of Chloe Kane\",\n          \"\\u30e1\\u30a4\\u30af\\u30a2\\u30ac\\u30fc\\u30eb\",\n          \"Victoria & Abdul\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"overview\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 7916,\n        \"samples\": [\n          \"In a summer in Shonan village, Sumiko is the daughter of an important upper-class Shikishima family, she loves to paint pictures, is going through a cooling-off of an arranged marriage that did not work out. However, she feels attraction for Nishina a rough and obscene man ...  On the other hand, the younger sister, Naomi Sumiko is envious of her sister for her beauty. Naomi feels ugly since all men seem to like Sumiko. Both sisters then become embroiled in a major problem in discovering the real intentions of Nishina, a man who hides behind a mask to rape women.\",\n          \"Four friends, working in a haunted house ride at a night market, unintentionally cause the death of an elderly man with heart disease through fright. They decide to bury his body within the haunted house, which turns out to be beneficial for the attraction... at least for a little while.\",\n          \"Aarav and Chandni's passionate college romance is struck by adulthood far too soon, forcing the two young lovers to balance their ambitions with responsibility and realize the evolved meaning of love.\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"adult\",\n      \"properties\": {\n        \"dtype\": \"boolean\",\n        \"num_unique_values\": 1,\n        \"samples\": [\n          false\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"original_language\",\n      \"properties\": {\n        \"dtype\": \"category\",\n        \"num_unique_values\": 85,\n        \"samples\": [\n          \"sk\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"popularity\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 16.720911050532752,\n        \"min\": 0.0,\n        \"max\": 710.4971,\n        \"num_unique_values\": 7768,\n        \"samples\": [\n          1.4341\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"vote_average\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 2.9406206381584665,\n        \"min\": 0.0,\n        \"max\": 10.0,\n        \"num_unique_values\": 2284,\n        \"samples\": [\n          6.489\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"vote_count\",\n      \"properties\": {\n        \"dtype\": \"number\",\n        \"std\": 3443,\n        \"min\": 0,\n        \"max\": 39539,\n        \"num_unique_values\": 2736,\n        \"samples\": [\n          3342\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"release_date\",\n      \"properties\": {\n        \"dtype\": \"date\",\n        \"min\": \"\",\n        \"max\": \"2031-12-17\",\n        \"num_unique_values\": 4128,\n        \"samples\": [\n          \"1985-11-01\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    }\n  ]\n}"
+            }
+          },
+          "metadata": {},
+          "execution_count": 27
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "final_data.to_csv('Trendin_Movies.csv', index = False)"
+      ],
+      "metadata": {
+        "id": "Ai5BXT6S0Ifp"
+      },
+      "execution_count": 30,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "final_data.info()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yyMPxBJC1RIx",
+        "outputId": "db56f218-7ac0-4723-b95a-c42e9d7ca8d4"
+      },
+      "execution_count": 29,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "<class 'pandas.core.frame.DataFrame'>\n",
+            "Index: 10019 entries, 0 to 19\n",
+            "Data columns (total 10 columns):\n",
+            " #   Column             Non-Null Count  Dtype  \n",
+            "---  ------             --------------  -----  \n",
+            " 0   id                 10019 non-null  int64  \n",
+            " 1   title              10019 non-null  object \n",
+            " 2   original_title     10019 non-null  object \n",
+            " 3   overview           10019 non-null  object \n",
+            " 4   adult              10019 non-null  bool   \n",
+            " 5   original_language  10019 non-null  object \n",
+            " 6   popularity         10019 non-null  float64\n",
+            " 7   vote_average       10019 non-null  float64\n",
+            " 8   vote_count         10019 non-null  int64  \n",
+            " 9   release_date       10019 non-null  object \n",
+            "dtypes: bool(1), float64(2), int64(2), object(5)\n",
+            "memory usage: 1.0+ MB\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "P-Hfl8jc1acO"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
